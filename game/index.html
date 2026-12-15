@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miss Primm's Glasshouse, 1897 — Spot the Difference</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #10322a; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: crosshair; }
+  .sr { position: absolute; left: -9999px; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800" aria-label="Miss Primm's Glasshouse spot-the-difference game"></canvas>
+<p class="sr">The same Victorian glasshouse before and after the great storm of 1897.
+Click either panel where the weather rearranged things. Keys: H hint, Z zoom lens,
+arrow keys and Enter to ring a difference, N next scene, 1-6 modes, M wings map, L ledger.
+100 scenes across 7 wings, 6 modes, 12 gardener ranks.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
